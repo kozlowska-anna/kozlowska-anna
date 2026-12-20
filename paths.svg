@@ -14,19 +14,10 @@
       <path fill="none" stroke="currentColor" d="M0 26 C32 22 58 6 96 6 C167 6 221 43 280 43 C314 43 337 27 360 25"/>
       <circle cx="96" cy="6" r="2.4"/>
     </g>
-    <g color="#97aee9" fill="currentColor">
-      <path fill="none" stroke="currentColor" d="M0 27 C25 46 53 29 85 29 S144 48 209 48 C225 48 235 37 248 39 S309 49 360 25"/>
-      <circle cx="260" cy="40.4" r="2"/>
-    </g>
     <g color="#6ebce8" fill="currentColor">
       <path fill="none" stroke="currentColor" d="M0 23 C39 21 59 42 106 42 S169 13 210 13 S290 42 360 24"/>
       <circle cx="106" cy="42" r="2.4"/>
       <circle cx="210" cy="13" r="2.5"/>
-    </g>
-    <g color="#739cde" fill="currentColor">
-      <path fill="none" stroke="currentColor" d="M0 29 C42 37 62 19 89 19 S120 43 145 43 C180 43 211 25 241 25 S318 48 360 28"/>
-      <circle cx="145" cy="43" r="2.1"/>
-      <circle cx="241" cy="25" r="2.2"/>
     </g>
     <g color="#4289cb" fill="currentColor">
       <path fill="none" stroke="currentColor" d="M0 32 C45 32 72 14 109 14 S165 40 201 40 S259 19 292 19 S337 26 360 28"/>
