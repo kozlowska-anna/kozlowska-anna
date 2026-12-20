@@ -6,6 +6,6 @@ I'm an independent developer who values privacy, autonomy, and user control in s
 
 **Curiosity-driven. Building useful things with AI. Useless ones too.**
 
-<img src="./paths.svg?v=3af0f86" width="360" alt="">
+<img src="./paths.svg?v=735ef6e" width="360" alt="">
 
 </div>
